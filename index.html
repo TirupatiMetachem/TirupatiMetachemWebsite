@@ -27,7 +27,8 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" /></noscript>
   <link rel="stylesheet" href="main.css" />
 
   <!-- Structured data -->
@@ -140,7 +141,7 @@
   <header class="nav">
     <div class="container nav__inner">
       <a href="index.html" class="nav__brand" aria-label="Tirupati Metachems — home">
-        <img class="nav__mark" src="assets/img/logo.png" alt="" width="40" height="40" />
+        <picture><source srcset="assets/img/logo.webp" type="image/webp" /><img class="nav__mark" src="assets/img/logo.png" alt="" width="40" height="40" /></picture>
         <span class="nav__brand-text">
           <span class="nav__brand-name">Tirupati Metachems</span>
           <span class="nav__brand-sub">Foundry Chemicals · Resin Coated Sand</span>
@@ -182,7 +183,7 @@
     <!-- ======================= HERO ======================= -->
     <section class="hero" id="home" aria-label="Introduction">
       <div class="hero__media" data-parallax="0.12">
-        <img src="assets/img/hero-foundry.jpg" alt="Foundry workers pouring molten metal in an industrial foundry, sparks flying" width="1920" height="1080" fetchpriority="high" />
+        <picture><source srcset="assets/img/hero-foundry.webp" type="image/webp" /><img src="assets/img/hero-foundry.jpg" alt="Foundry workers pouring molten metal in an industrial foundry, sparks flying" width="1920" height="1080" fetchpriority="high" /></picture>
       </div>
       <div class="hero__scrim"></div>
       <div class="hero__grid"></div>
@@ -348,7 +349,7 @@
 
     <!-- ======================= FINAL CTA ======================= -->
     <section class="section final-cta" id="cta">
-      <div class="final-cta__media"><img src="assets/img/ind-ladle.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+      <div class="final-cta__media"><picture><source srcset="assets/img/ind-ladle.webp" type="image/webp" /><img src="assets/img/ind-ladle.jpg" alt="" aria-hidden="true" loading="lazy" width="1600" height="1067" /></picture></div>
       <div class="final-cta__scrim"></div>
       <div class="container final-cta__content">
         <span class="eyebrow eyebrow--light" style="justify-content:center">Speak With Our Team</span>
@@ -379,7 +380,7 @@
     <div class="container">
       <div class="footer__grid">
         <div>
-          <img class="footer__logo" src="assets/img/logo.png" alt="Tirupati Metachems logo" width="56" height="56" loading="lazy" />
+          <picture><source srcset="assets/img/logo.webp" type="image/webp" /><img class="footer__logo" src="assets/img/logo.png" alt="Tirupati Metachems logo" width="56" height="56" loading="lazy" /></picture>
           <div class="footer__brand-name">Tirupati Metachems</div>
           <p class="footer__brand-tag">Foundry Chemicals &amp; Resin Coated Sand Manufacturer.</p>
         </div>
