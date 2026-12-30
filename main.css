@@ -1553,7 +1553,7 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; 
   --ink-800: var(--paper-2);
   --ink-900: var(--paper-3);
   --text-light: var(--text-dark);
-  --text-light-mut: var(--text-dark-mut);
+  --text-light-mut: #5a6470;
   --line-dark: var(--line-light);
   --copper-bright: var(--copper-ink);
   background: var(--paper);
