@@ -758,7 +758,7 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; 
   gap: 2rem;
   margin-bottom: clamp(2.5rem, 5vw, 4rem);
 }
-.products__header .btn--accent { background: var(--copper); }
+.products__header .btn--accent { background: var(--copper-ink); }
 .products__header .btn--dark {
   background: var(--paper);
   color: var(--text-dark);
@@ -1555,7 +1555,7 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; 
   --text-light: var(--text-dark);
   --text-light-mut: var(--text-dark-mut);
   --line-dark: var(--line-light);
-  --copper-bright: var(--copper);
+  --copper-bright: var(--copper-ink);
   background: var(--paper);
   color: var(--text-dark);
 }
@@ -1570,7 +1570,7 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; 
 .table-wrap { overflow-x: auto; margin-top: clamp(2.5rem, 5vw, 4rem); border: 1px solid var(--line-light); background: var(--paper-2); }
 .spec-table { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.82rem; }
 .spec-table th, .spec-table td { padding: 0.85rem 1.1rem; text-align: left; border-bottom: 1px solid var(--line-light); white-space: nowrap; }
-.spec-table th { color: var(--copper); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.68rem; }
+.spec-table th { color: var(--copper-ink); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.68rem; }
 .spec-table td { color: var(--text-dark-mid); }
 .spec-table tbody tr:hover td { background: var(--paper-3); }
 @media (max-width: 640px) { .spec-table th, .spec-table td { padding: 0.6rem 0.7rem; font-size: 0.72rem; } }
@@ -1599,7 +1599,7 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; 
 .cat-card { background: var(--paper-2); border: 1px solid var(--line-light); padding: clamp(1.6rem, 3vw, 2.2rem); display: flex; flex-direction: column; align-items: flex-start; transition: border-color 0.3s var(--ease), transform 0.3s var(--ease); }
 .cat-card:hover { border-color: rgba(189, 124, 62, 0.55); transform: translateY(-3px); }
 .cat-card__head { display: flex; justify-content: space-between; width: 100%; gap: 1rem; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-dark-mut); }
-.cat-card__type { color: var(--copper); font-weight: 600; }
+.cat-card__type { color: var(--copper-ink); font-weight: 600; }
 .cat-card__title { margin-top: 1.2rem; font-size: clamp(1.25rem, 2.2vw, 1.6rem); font-weight: 700; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1.25; }
 .cat-card__desc { margin-top: 0.8rem; color: var(--text-dark-mid); font-size: 0.92rem; line-height: 1.7; flex: 1; }
 .cat-card .btn { margin-top: 1.6rem; }
